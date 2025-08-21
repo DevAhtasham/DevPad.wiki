@@ -24,4 +24,4 @@ DevPad is perfect for beginners because:
 
 - Check our [FAQ](./FAQ) page
 - Visit [Basic Tutorial](./Basic-Tutorial) for step-by-step guidance
-- Create an [issue](../../issues) if you find a problem
+- Create an [issue](../DevPad/issues) if you find a problem
