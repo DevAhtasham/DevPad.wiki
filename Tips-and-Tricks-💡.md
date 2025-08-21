@@ -1,5 +1,3 @@
-# Tips and Tricks 💡
-
 Make the most of DevPad with these helpful tips and tricks!
 
 ## Getting Started Tips 🌟
