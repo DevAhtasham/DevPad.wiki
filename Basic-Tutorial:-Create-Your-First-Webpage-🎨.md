@@ -1,5 +1,3 @@
-# Basic Tutorial: Create Your First Webpage 🎨
-
 Let's create a simple webpage together using DevPad!
 
 ## Project: Personal Introduction Card
