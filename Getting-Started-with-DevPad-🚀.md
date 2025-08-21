@@ -1,5 +1,3 @@
-# Getting Started with DevPad 🚀
-
 Welcome to DevPad! Let's get you started with web development.
 
 ## Starting DevPad
