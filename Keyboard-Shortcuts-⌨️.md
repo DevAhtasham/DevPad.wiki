@@ -1,5 +1,3 @@
-# Keyboard Shortcuts ⌨️
-
 Learn these shortcuts to code faster in DevPad!
 
 ## Basic Shortcuts
