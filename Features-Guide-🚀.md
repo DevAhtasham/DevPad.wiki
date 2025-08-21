@@ -1,5 +1,3 @@
-# Features Guide 🚀
-
 Explore all the helpful features that make DevPad perfect for learning web development!
 
 ## Editor Features 📝
